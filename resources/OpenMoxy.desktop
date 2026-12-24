@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=OpenMoxy
+Exec=OpenMoxy
+Icon=openmoxy_icon
+Type=Application
+Categories=Network;Utility;
+Terminal=false
