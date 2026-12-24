@@ -1,7 +1,12 @@
 #include <iostream>
 
+// Project Includes
+#include "uiManager.hpp"
+
 int main() {
-    std::cout << "Working compilation\n";
+    OM::UiManager uiManager;
+
+    uiManager.run();
 
     return 0;
 }

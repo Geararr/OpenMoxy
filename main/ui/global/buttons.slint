@@ -1,0 +1,27 @@
+import { Theme } from "theme.slint";
+
+export component CustomButton inherits Rectangle {
+    in property <string> text;
+    in property <color> text-color: Theme.text-primary;
+    in property <length> font-size: 16px;
+    callback clicked <=> touch.clicked;
+
+    in property <bool> selected: false;
+    in property <bool> enabled: true;
+
+    height: 32px;
+    border-radius: 4px;
+    background: enabled ? (selected ? Theme.button-selected : (touch.has-hover ? Theme.button-hover : Theme.button-normal)) : Theme.button-selected;
+
+    touch := TouchArea { enabled: enabled; }
+
+    Text {
+        width: parent.width - 16px;
+        text: root.text;
+        font-size: root.font-size;
+        color: root.text-color;
+        horizontal-alignment: center;
+        vertical-alignment: center;
+        overflow: elide;
+    }
+}
