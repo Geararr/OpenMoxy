@@ -1,7 +1,7 @@
 FROM ubuntu:26.04
 
 ENV DEBIAN_FRONTEND=noninteractive \
-    XMAKE_ROOT=y \
+    XMAKE_ROOT=/root/.xmake \
     CARGO_HOME=/root/.cargo \
     RUSTUP_HOME=/root/.rustup \
     PATH="/root/.cargo/bin:${PATH}" \
@@ -26,6 +26,9 @@ RUN apt-get -o Acquire::Retries=5 update && apt-get -o Acquire::Retries=5 instal
     xorg-dev \
     libfontconfig-dev \
     libssl-dev \
+    libcurl4-openssl-dev \
+    libtag-dev \
+    libjpeg-turbo8-dev \
     nlohmann-json3-dev \
     software-properties-common \
     && add-apt-repository -y ppa:xmake-io/xmake \
@@ -43,5 +46,3 @@ RUN cd /app/resources \
     && chmod +x linuxdeploy-x86_64.AppImage \
     && ./linuxdeploy-x86_64.AppImage --appimage-extract \
     && mv squashfs-root /opt/linuxdeploy
-
-RUN python3 compile.py all

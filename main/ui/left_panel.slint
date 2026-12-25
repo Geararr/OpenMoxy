@@ -2,9 +2,10 @@ import { ScrollView } from "std-widgets.slint";
 import { Theme } from "global/theme.slint";
 
 import { CustomButton } from "global/buttons.slint";
+import { OM-Globals } from "global/globals.slint";
 
 export component LeftPanel inherits Rectangle {
-    border-radius: 8px;
+    border-radius: 4px;
     background: Theme.background-panel;
 
     scroll := ScrollView {
@@ -18,10 +19,18 @@ export component LeftPanel inherits Rectangle {
 
             CustomButton {
                 text: "Sounds";
+                selected: OM-Globals.current-page == 0;
+                clicked => {
+                    OM-Globals.set-page(0);
+                }
             }
 
             CustomButton {
                 text: "Settings";
+                selected: OM-Globals.current-page == 1;
+                clicked => {
+                    OM-Globals.set-page(1);
+                }
             }
         }
     }

@@ -1,0 +1,17 @@
+{
+    cmdlines = {
+        "xmake f -p linux -a x86_64 -m debug -y",
+        "xmake -j3 -v",
+        "xmake lua /usr/share/xmake/modules/private/utils/statistics.lua --verbose",
+        "xmake lua /usr/share/xmake/actions/build/cleaner.lua --verbose",
+        "xmake f -p linux -a x86_64 -m debug -y",
+        "xmake -j3 -v",
+        "xmake lua /usr/share/xmake/modules/private/utils/statistics.lua --verbose",
+        "xmake lua /usr/share/xmake/actions/build/cleaner.lua --verbose",
+        "xmake f -p linux -a x86_64 -m debug -y",
+        "xmake f -p linux -a x86_64 -m debug -y",
+        "xmake require -f --build -y -v",
+        "xmake -j3 -vD",
+        "xmake lua /usr/share/xmake/modules/private/utils/statistics.lua --diagnosis --verbose"
+    }
+}

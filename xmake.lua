@@ -10,13 +10,12 @@ package("slint_source")
     set_sourcedir(path.join(os.projectdir(), "resources/slint_wrapper"))
 
     on_install("windows", "linux", "mingw", function (package)
-        local args = {
-            "-DRust_CARGO_TARGET=i686-pc-windows-gnu",
-            "-DRust_CARGO_TARGET=x86_64-pc-windows-gnu"
-        }
         local acArgs = {}
-        if (is_plat("windows", "mingw") and package:is_arch("i386")) then table.insert(acArgs, args[1]) end
-        if (is_plat("windows", "mingw") and package:is_arch("x86_64")) then table.insert(acArgs, args[2]) end
+        if is_plat("windows", "mingw") and package:is_arch("i386") then
+            table.insert(acArgs, "-DRust_CARGO_TARGET=i686-pc-windows-gnu")
+        elseif is_plat("windows", "mingw") and package:is_arch("x86_64") then
+            table.insert(acArgs, "-DRust_CARGO_TARGET=x86_64-pc-windows-gnu")
+        end
         import("package.tools.cmake").install(package, acArgs)
     end)
 
@@ -32,12 +31,12 @@ if is_plat("windows", "mingw") then
     add_requires("libcurl", {configs = {ssl = "winssl"}})
 elseif is_plat("linux") then
     add_requires("slint_source v1.18.0", {configs = {shared = false}})
+    add_requires("libcurl")
 end
 
-local function getParent(path)
-    path = path:gsub("([/\\]+)$", "")
-
-    return path:match("^(.*)[/\\]")
+local function getParent(p)
+    p = p:gsub("([/\\]+)$", "")
+    return p:match("^(.*)[/\\]")
 end
 
 target("OpenMoxy")
@@ -57,7 +56,7 @@ target("OpenMoxy")
         end
     end)
 
-    add_packages("nlohmann_json", "taglib", "slint_source", "libjpeg-turbo", "cpr")
+    add_packages("nlohmann_json", "taglib", "slint_source", "libjpeg-turbo", "cpr", "libcurl")
 
     before_build(function (target)
         print("Compiling Slint UI files...")
@@ -81,8 +80,8 @@ target("OpenMoxy")
         if is_plat("windows", "mingw") then
             set_policy("build.optimization.lto", false)
         else
-	        set_policy("build.optimization.lto", true)
-	    end
+            set_policy("build.optimization.lto", true)
+        end
     end
 
     if is_plat("windows", "mingw") then
@@ -96,8 +95,7 @@ target("OpenMoxy")
         local plat = target:plat()
         local arch = target:arch()
         local mode = get_config("mode") or "release"
-        local platName = plat
-        if plat == "mingw" or plat == "windows" then platName = "win" end
+        local platName = (plat == "mingw" or plat == "windows") and "win" or plat
         local outdir = path.join("export/packaged", string.format("OpenMoxy-%s-%s-%s", platName, arch, mode))
         local appdir = "export/appdir"
 
@@ -115,34 +113,29 @@ target("OpenMoxy")
                 os.trycp(path.join(pkg:installdir(), "lib", "*.dll"), outdir)
             end
 
-            local zipname = outdir .. ".zip"
+            local zipname = path.absolute(outdir .. ".zip")
             print("Zipping Windows release...")
             local og_dir = os.curdir()
             os.cd(outdir)
-            os.exec(string.format("zip -r ../../../%s .", zipname))
+            os.execv("zip", {"-r", zipname, "."})
             os.cd(og_dir)
         elseif plat == "linux" then
             print("Creating Linux AppImage...")
 
             os.rm(appdir)
 
-            local appImageOut = path.absolute(path.join(
-                getParent(outdir),
-                string.format("OpenMoxy-%s-%s-%s.AppImage", platName, arch, mode)
-            ))
-
             os.execv("/opt/linuxdeploy/AppRun", {
-             "--appdir", appdir,
-             "--executable", path.absolute(path.join(outdir, "OpenMoxy")),
-              "--desktop-file", "resources/OpenMoxy.desktop",
-              "--icon-file", "resources/openmoxy_icon.svg",
-              "--custom-apprun", "resources/AppRun",
-              "--output", "appimage"
-              }, {
+                "--appdir", appdir,
+                "--executable", path.absolute(path.join(outdir, "OpenMoxy")),
+                "--desktop-file", "resources/OpenMoxy.desktop",
+                "--icon-file", "resources/openmoxy_icon.svg",
+                "--custom-apprun", "resources/AppRun",
+                "--output", "appimage"
+            }, {
                 envs = {
-                    OUTPUT = path.absolute(path.join(getParent(outdir), "OpenMoxy.AppImage"))
+                    OUTPUT = path.absolute(path.join(getParent(outdir), string.format("OpenMoxy-%s-%s-%s.AppImage", platName, arch, mode)))
                 }
-              })
+            })
         end
 
         os.rm(outdir)

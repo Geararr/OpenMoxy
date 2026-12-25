@@ -1,0 +1,22 @@
+export struct Setting {
+    name: string,
+    value: string,
+    color-wheel: bool
+}
+
+export global OM-Globals {
+    in-out property <int> current-page;
+    callback set-page(int);
+
+    in-out property <[Setting]> settings;
+    callback set-setting(string, string); // key - value
+
+    callback reload-settings();
+    callback save-settings();
+    callback reset-settings();
+
+    // utils
+
+    pure callback to-hex(color) -> string;
+    pure callback from-hex(string) -> color;
+}
