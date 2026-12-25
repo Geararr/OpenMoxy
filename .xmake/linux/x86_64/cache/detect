@@ -1,86 +1,237 @@
 {
+    find_programver_fetch_package_system = {
+        ["/usr/bin/ninja"] = "1.13.2",
+        ["/usr/bin/cmake"] = "4.2.3"
+    },
+    find_program_mingw_arch_i386_plat_mingw_checktoolmrc = {
+        ["i686-w64-mingw32-windres"] = "/usr/bin/i686-w64-mingw32-windres"
+    },
+    ["core.tools.gcc.has_cflags"] = {
+        ["/usr/bin/i686-w64-mingw32-g++_"] = {
+            ["-Xassembler"] = true,
+            ["-save-temps"] = true,
+            ["-pass-exit-codes"] = true,
+            ["-Xpreprocessor"] = true,
+            ["-B"] = true,
+            ["-S"] = true,
+            ["-print-multi-directory"] = true,
+            ["-print-libgcc-file-name"] = true,
+            ["-print-sysroot"] = true,
+            ["-v"] = true,
+            ["-print-multiarch"] = true,
+            ["-Xlinker"] = true,
+            ["-dumpspecs"] = true,
+            ["-dumpversion"] = true,
+            ["-E"] = true,
+            ["-print-multi-lib"] = true,
+            ["-dumpmachine"] = true,
+            ["-print-multi-os-directory"] = true,
+            ["--version"] = true,
+            ["-pie"] = true,
+            ["-c"] = true,
+            ["-x"] = true,
+            ["-time"] = true,
+            ["--param"] = true,
+            ["-no-canonical-prefixes"] = true,
+            ["-shared"] = true,
+            ["-print-sysroot-headers-suffix"] = true,
+            ["-o"] = true,
+            ["--target-help"] = true,
+            ["-print-search-dirs"] = true,
+            ["-pipe"] = true,
+            ["--help"] = true
+        },
+        ["/usr/bin/i686-w64-mingw32-gcc_"] = {
+            ["-Xassembler"] = true,
+            ["-save-temps"] = true,
+            ["-pass-exit-codes"] = true,
+            ["-Xpreprocessor"] = true,
+            ["-B"] = true,
+            ["-S"] = true,
+            ["-print-multi-directory"] = true,
+            ["-print-libgcc-file-name"] = true,
+            ["-print-sysroot"] = true,
+            ["-v"] = true,
+            ["-print-multiarch"] = true,
+            ["-Xlinker"] = true,
+            ["-dumpspecs"] = true,
+            ["-dumpversion"] = true,
+            ["-E"] = true,
+            ["-print-multi-lib"] = true,
+            ["-dumpmachine"] = true,
+            ["-print-multi-os-directory"] = true,
+            ["--version"] = true,
+            ["-pie"] = true,
+            ["-c"] = true,
+            ["-x"] = true,
+            ["-time"] = true,
+            ["--param"] = true,
+            ["-no-canonical-prefixes"] = true,
+            ["-shared"] = true,
+            ["-print-sysroot-headers-suffix"] = true,
+            ["-o"] = true,
+            ["--target-help"] = true,
+            ["-print-search-dirs"] = true,
+            ["-pipe"] = true,
+            ["--help"] = true
+        }
+    },
+    find_program_mingw_arch_i386_plat_mingw_checktoolcxx = {
+        ["i686-w64-mingw32-g++"] = "/usr/bin/i686-w64-mingw32-g++"
+    },
+    ["detect.sdks.find_dotnet"] = {
+        dotnet = false
+    },
+    find_program_mingw_arch_i386_plat_mingw_checktoolas = {
+        ["i686-w64-mingw32-gcc"] = "/usr/bin/i686-w64-mingw32-gcc"
+    },
     ["detect.sdks.find_mingw"] = {
         mingw = {
-            cross = "i686-w64-mingw32-",
             sdkdir = "/usr",
-            bindir = "/usr/bin"
+            bindir = "/usr/bin",
+            cross = "i686-w64-mingw32-"
         }
+    },
+    find_program = {
+        gcc = "/usr/bin/gcc",
+        gzip = "/usr/bin/gzip",
+        brew = false,
+        nim = false,
+        cmake = "/usr/bin/cmake",
+        ninja = "/usr/bin/ninja",
+        dotnet = false,
+        git = "/usr/bin/git",
+        curl = "/usr/bin/curl",
+        tar = "/usr/bin/tar",
+        ["/usr/bin/i686-w64-mingw32-g++"] = "/usr/bin/i686-w64-mingw32-g++",
+        zig = false,
+        ["/usr/bin/i686-w64-mingw32-gcc"] = "/usr/bin/i686-w64-mingw32-gcc"
     },
     find_program_mingw_arch_i386_plat_mingw_checktoolranlib = {
         ["i686-w64-mingw32-ranlib"] = "/usr/bin/i686-w64-mingw32-ranlib"
     },
+    ["detect.sdks.find_vcpkgdir"] = false,
     find_package_mingw_i386_fetch_package_xmake = {
-        ["xmake::cpr_b4ee8ba57258485eae4fab1b613ab447_release_1.14.2_external"] = {
-            version = "1.14.2",
-            linkdirs = {
-                "/root/.xmake/packages/c/cpr/1.14.2/b4ee8ba57258485eae4fab1b613ab447/lib"
-            },
-            license = "MIT",
-            static = true,
+        ["xmake::slint_source_2c2f2b0765024702bfe0224c17ba060c_release_v1.18.0_external"] = {
             libfiles = {
-                "/root/.xmake/packages/c/cpr/1.14.2/b4ee8ba57258485eae4fab1b613ab447/lib/libcpr.a"
+                "/workspace/build/.packages/s/slint_source/v1.18.0/2c2f2b0765024702bfe0224c17ba060c/lib/libslint_cpp.dll.a",
+                "/workspace/build/.packages/s/slint_source/v1.18.0/2c2f2b0765024702bfe0224c17ba060c/lib/slint_cpp.dll"
             },
+            static = true,
+            linkdirs = {
+                "/workspace/build/.packages/s/slint_source/v1.18.0/2c2f2b0765024702bfe0224c17ba060c/lib"
+            },
+            version = "v1.18.0",
             links = {
-                "cpr"
+                "slint_cpp"
             },
             sysincludedirs = {
-                "/root/.xmake/packages/c/cpr/1.14.2/b4ee8ba57258485eae4fab1b613ab447/include"
-            }
+                "/workspace/build/.packages/s/slint_source/v1.18.0/2c2f2b0765024702bfe0224c17ba060c/include",
+                "/workspace/build/.packages/s/slint_source/v1.18.0/2c2f2b0765024702bfe0224c17ba060c/include/slint"
+            },
+            shared = true
         },
         ["xmake::nlohmann_json_1345207c88134fbc93af8ad5d60ec8e0_release_v3.12.0_external"] = {
-            version = "v3.12.0",
+            license = "MIT",
             sysincludedirs = {
                 "/root/.xmake/packages/n/nlohmann_json/v3.12.0/1345207c88134fbc93af8ad5d60ec8e0/include"
             },
-            license = "MIT"
-        },
-        ["xmake::zlib_264affa4ed7347e999d99d8958b86a3e_release_v1.4_external"] = {
-            version = "v1.4",
-            linkdirs = {
-                "/root/.xmake/packages/z/zlib/v1.4/264affa4ed7347e999d99d8958b86a3e/lib"
-            },
-            license = "zlib",
-            static = true,
-            libfiles = {
-                "/root/.xmake/packages/z/zlib/v1.4/264affa4ed7347e999d99d8958b86a3e/lib/libz.a"
-            },
-            links = {
-                "z"
-            },
-            sysincludedirs = {
-                "/root/.xmake/packages/z/zlib/v1.4/264affa4ed7347e999d99d8958b86a3e/include"
-            }
+            version = "v3.12.0"
         },
         ["xmake::taglib_d7034b93886f4d75aa57f95b7f3ec08f_release_v2.3.2_external"] = {
-            version = "v2.3.2",
-            linkdirs = {
-                "/root/.xmake/packages/t/taglib/v2.3.2/d7034b93886f4d75aa57f95b7f3ec08f/lib"
-            },
-            defines = "TAGLIB_STATIC",
             license = "LGPL-2.1",
             static = true,
-            sysincludedirs = {
-                "/root/.xmake/packages/t/taglib/v2.3.2/d7034b93886f4d75aa57f95b7f3ec08f/include"
-            },
+            defines = "TAGLIB_STATIC",
             links = {
                 "tag_c",
                 "tag"
             },
+            version = "v2.3.2",
             libfiles = {
                 "/root/.xmake/packages/t/taglib/v2.3.2/d7034b93886f4d75aa57f95b7f3ec08f/lib/libtag_c.a",
                 "/root/.xmake/packages/t/taglib/v2.3.2/d7034b93886f4d75aa57f95b7f3ec08f/lib/libtag.a"
+            },
+            sysincludedirs = {
+                "/root/.xmake/packages/t/taglib/v2.3.2/d7034b93886f4d75aa57f95b7f3ec08f/include"
+            },
+            linkdirs = {
+                "/root/.xmake/packages/t/taglib/v2.3.2/d7034b93886f4d75aa57f95b7f3ec08f/lib"
             }
         },
         ["xmake::utfcpp_f8aa9a72920f4b25ba746b99da8ac6d1_release_v5.0.0_external"] = {
-            version = "v5.0.0",
+            license = "BSL-1.0",
             sysincludedirs = {
                 "/root/.xmake/packages/u/utfcpp/v5.0.0/f8aa9a72920f4b25ba746b99da8ac6d1/include",
                 "/root/.xmake/packages/u/utfcpp/v5.0.0/f8aa9a72920f4b25ba746b99da8ac6d1/include/utf8cpp"
             },
-            license = "BSL-1.0"
+            version = "v5.0.0"
+        },
+        ["xmake::libjpeg-turbo_0d48bab0120d483d97e197ee9492d243_release_3.1.4+1_external"] = {
+            license = "BSD-3-Clause",
+            static = true,
+            sysincludedirs = {
+                "/root/.xmake/packages/l/libjpeg-turbo/3.1.4+1/0d48bab0120d483d97e197ee9492d243/include"
+            },
+            version = "3.1.4+1",
+            linkdirs = {
+                "/root/.xmake/packages/l/libjpeg-turbo/3.1.4+1/0d48bab0120d483d97e197ee9492d243/lib"
+            },
+            links = {
+                "turbojpeg",
+                "jpeg"
+            },
+            libfiles = {
+                "/root/.xmake/packages/l/libjpeg-turbo/3.1.4+1/0d48bab0120d483d97e197ee9492d243/lib/libturbojpeg.a",
+                "/root/.xmake/packages/l/libjpeg-turbo/3.1.4+1/0d48bab0120d483d97e197ee9492d243/lib/libjpeg.a"
+            }
+        },
+        ["xmake::cpr_b4ee8ba57258485eae4fab1b613ab447_release_1.14.2_external"] = {
+            license = "MIT",
+            static = true,
+            sysincludedirs = {
+                "/root/.xmake/packages/c/cpr/1.14.2/b4ee8ba57258485eae4fab1b613ab447/include"
+            },
+            version = "1.14.2",
+            linkdirs = {
+                "/root/.xmake/packages/c/cpr/1.14.2/b4ee8ba57258485eae4fab1b613ab447/lib"
+            },
+            links = {
+                "cpr"
+            },
+            libfiles = {
+                "/root/.xmake/packages/c/cpr/1.14.2/b4ee8ba57258485eae4fab1b613ab447/lib/libcpr.a"
+            }
+        },
+        ["xmake::zlib_264affa4ed7347e999d99d8958b86a3e_release_v1.4_external"] = {
+            license = "zlib",
+            static = true,
+            sysincludedirs = {
+                "/root/.xmake/packages/z/zlib/v1.4/264affa4ed7347e999d99d8958b86a3e/include"
+            },
+            version = "v1.4",
+            linkdirs = {
+                "/root/.xmake/packages/z/zlib/v1.4/264affa4ed7347e999d99d8958b86a3e/lib"
+            },
+            links = {
+                "z"
+            },
+            libfiles = {
+                "/root/.xmake/packages/z/zlib/v1.4/264affa4ed7347e999d99d8958b86a3e/lib/libz.a"
+            }
         },
         ["xmake::libcurl_029729f74f2248d4aa449b154ad87bed_release_8.21.0_external"] = {
+            libfiles = {
+                "/root/.xmake/packages/l/libcurl/8.21.0/029729f74f2248d4aa449b154ad87bed/lib/libcurl.a"
+            },
+            linkdirs = {
+                "/root/.xmake/packages/l/libcurl/8.21.0/029729f74f2248d4aa449b154ad87bed/lib"
+            },
             version = "8.21.0",
+            links = {
+                "curl"
+            },
+            license = "MIT",
+            static = true,
             syslinks = {
                 "advapi32",
                 "crypt32",
@@ -92,206 +243,55 @@
                 "bcrypt",
                 "secur32"
             },
-            license = "MIT",
-            linkdirs = {
-                "/root/.xmake/packages/l/libcurl/8.21.0/029729f74f2248d4aa449b154ad87bed/lib"
-            },
             defines = "CURL_STATICLIB",
-            static = true,
-            libfiles = {
-                "/root/.xmake/packages/l/libcurl/8.21.0/029729f74f2248d4aa449b154ad87bed/lib/libcurl.a"
-            },
             sysincludedirs = {
                 "/root/.xmake/packages/l/libcurl/8.21.0/029729f74f2248d4aa449b154ad87bed/include"
-            },
-            links = {
-                "curl"
-            }
-        },
-        ["xmake::libjpeg-turbo_0d48bab0120d483d97e197ee9492d243_release_3.1.4+1_external"] = {
-            version = "3.1.4+1",
-            linkdirs = {
-                "/root/.xmake/packages/l/libjpeg-turbo/3.1.4+1/0d48bab0120d483d97e197ee9492d243/lib"
-            },
-            license = "BSD-3-Clause",
-            static = true,
-            libfiles = {
-                "/root/.xmake/packages/l/libjpeg-turbo/3.1.4+1/0d48bab0120d483d97e197ee9492d243/lib/libturbojpeg.a",
-                "/root/.xmake/packages/l/libjpeg-turbo/3.1.4+1/0d48bab0120d483d97e197ee9492d243/lib/libjpeg.a"
-            },
-            links = {
-                "turbojpeg",
-                "jpeg"
-            },
-            sysincludedirs = {
-                "/root/.xmake/packages/l/libjpeg-turbo/3.1.4+1/0d48bab0120d483d97e197ee9492d243/include"
-            }
-        },
-        ["xmake::slint_source_2c2f2b0765024702bfe0224c17ba060c_release_v1.18.0_external"] = {
-            version = "v1.18.0",
-            linkdirs = {
-                "/workspace/build/.packages/s/slint_source/v1.18.0/2c2f2b0765024702bfe0224c17ba060c/lib"
-            },
-            libfiles = {
-                "/workspace/build/.packages/s/slint_source/v1.18.0/2c2f2b0765024702bfe0224c17ba060c/lib/libslint_cpp.dll.a",
-                "/workspace/build/.packages/s/slint_source/v1.18.0/2c2f2b0765024702bfe0224c17ba060c/lib/slint_cpp.dll"
-            },
-            static = true,
-            shared = true,
-            links = {
-                "slint_cpp"
-            },
-            sysincludedirs = {
-                "/workspace/build/.packages/s/slint_source/v1.18.0/2c2f2b0765024702bfe0224c17ba060c/include",
-                "/workspace/build/.packages/s/slint_source/v1.18.0/2c2f2b0765024702bfe0224c17ba060c/include/slint"
             }
         }
     },
     find_program_mingw_arch_i386_plat_mingw_checktoolsh = {
         ["i686-w64-mingw32-g++"] = "/usr/bin/i686-w64-mingw32-g++"
     },
-    ["detect.sdks.find_dotnet"] = {
-        dotnet = false
-    },
-    find_program_mingw_arch_i386_plat_mingw_checktoolcxx = {
-        ["i686-w64-mingw32-g++"] = "/usr/bin/i686-w64-mingw32-g++"
-    },
-    find_program_mingw_arch_i386_plat_mingw_checktoolcc = {
-        ["i686-w64-mingw32-gcc"] = "/usr/bin/i686-w64-mingw32-gcc"
-    },
-    find_program_mingw_arch_i386_plat_mingw_checktoolmrc = {
-        ["i686-w64-mingw32-windres"] = "/usr/bin/i686-w64-mingw32-windres"
-    },
-    find_program_mingw_arch_i386_plat_mingw_checktoolas = {
-        ["i686-w64-mingw32-gcc"] = "/usr/bin/i686-w64-mingw32-gcc"
-    },
-    ["core.tools.gcc.has_cflags"] = {
-        ["/usr/bin/i686-w64-mingw32-g++_"] = {
-            ["-pipe"] = true,
-            ["-save-temps"] = true,
-            ["-print-multiarch"] = true,
-            ["-o"] = true,
-            ["-Xassembler"] = true,
-            ["--param"] = true,
-            ["-print-sysroot-headers-suffix"] = true,
-            ["--target-help"] = true,
-            ["-Xpreprocessor"] = true,
-            ["-c"] = true,
-            ["-no-canonical-prefixes"] = true,
-            ["-S"] = true,
-            ["-dumpmachine"] = true,
-            ["-B"] = true,
-            ["-pass-exit-codes"] = true,
-            ["-pie"] = true,
-            ["-v"] = true,
-            ["-print-multi-directory"] = true,
-            ["-print-libgcc-file-name"] = true,
-            ["-print-multi-os-directory"] = true,
-            ["-time"] = true,
-            ["-x"] = true,
-            ["-shared"] = true,
-            ["-Xlinker"] = true,
-            ["--version"] = true,
-            ["-dumpspecs"] = true,
-            ["-E"] = true,
-            ["-print-multi-lib"] = true,
-            ["-dumpversion"] = true,
-            ["-print-sysroot"] = true,
-            ["-print-search-dirs"] = true,
-            ["--help"] = true
-        },
-        ["/usr/bin/i686-w64-mingw32-gcc_"] = {
-            ["-pipe"] = true,
-            ["-save-temps"] = true,
-            ["-print-multiarch"] = true,
-            ["-o"] = true,
-            ["-Xassembler"] = true,
-            ["--param"] = true,
-            ["-print-sysroot-headers-suffix"] = true,
-            ["--target-help"] = true,
-            ["-Xpreprocessor"] = true,
-            ["-c"] = true,
-            ["-no-canonical-prefixes"] = true,
-            ["-S"] = true,
-            ["-dumpmachine"] = true,
-            ["-B"] = true,
-            ["-pass-exit-codes"] = true,
-            ["-pie"] = true,
-            ["-v"] = true,
-            ["-print-multi-directory"] = true,
-            ["-print-libgcc-file-name"] = true,
-            ["-print-multi-os-directory"] = true,
-            ["-time"] = true,
-            ["-x"] = true,
-            ["-shared"] = true,
-            ["-Xlinker"] = true,
-            ["--version"] = true,
-            ["-dumpspecs"] = true,
-            ["-E"] = true,
-            ["-print-multi-lib"] = true,
-            ["-dumpversion"] = true,
-            ["-print-sysroot"] = true,
-            ["-print-search-dirs"] = true,
-            ["--help"] = true
-        }
-    },
-    find_program_mingw_arch_i386_plat_mingw_checktoolar = {
-        ["i686-w64-mingw32-ar"] = "/usr/bin/i686-w64-mingw32-ar"
-    },
-    ["detect.sdks.find_ascend"] = {
-        ascend = false
+    find_package_mingw_i386_fetch_package_system = {
+        nlohmann_json_1345207c88134fbc93af8ad5d60ec8e0_release_external = false,
+        taglib_d7034b93886f4d75aa57f95b7f3ec08f_release_external = false,
+        ["libjpeg-turbo_0d48bab0120d483d97e197ee9492d243_release_external"] = false,
+        cpr_b4ee8ba57258485eae4fab1b613ab447_release_external = false,
+        utfcpp_f8aa9a72920f4b25ba746b99da8ac6d1_release_external = false,
+        libcurl_029729f74f2248d4aa449b154ad87bed_release_external = false,
+        zlib_264affa4ed7347e999d99d8958b86a3e_release_external = false
     },
     find_programver = {
         ["/usr/bin/cmake"] = "4.2.3"
     },
-    find_program_fetch_package_xmake = {
-        nasm = false,
-        ninja = false,
-        cmake = false
+    find_program_mingw_arch_i386_plat_mingw_checktoolar = {
+        ["i686-w64-mingw32-ar"] = "/usr/bin/i686-w64-mingw32-ar"
     },
-    ["detect.sdks.find_vcpkgdir"] = false,
-    find_program = {
-        zig = false,
-        cmake = "/usr/bin/cmake",
-        nim = false,
-        ["/usr/bin/i686-w64-mingw32-g++"] = "/usr/bin/i686-w64-mingw32-g++",
-        gcc = "/usr/bin/gcc",
-        gzip = "/usr/bin/gzip",
-        curl = "/usr/bin/curl",
-        git = "/usr/bin/git",
-        tar = "/usr/bin/tar",
-        ["/usr/bin/i686-w64-mingw32-gcc"] = "/usr/bin/i686-w64-mingw32-gcc",
-        dotnet = false,
-        ninja = "/usr/bin/ninja",
-        brew = false
+    ["lib.detect.has_flags"] = {
+        ["mingw_i386_/usr/bin/i686-w64-mingw32-gcc__cc_cxflags_-m32_-Wno-gnu-line-marker -Werror"] = true,
+        ["mingw_i386_/usr/bin/i686-w64-mingw32-g++__cxx_cxflags_-m32_-fvisibility-inlines-hidden"] = true,
+        ["mingw_i386_/usr/bin/i686-w64-mingw32-g++__cxx_cxflags_-m32_-std=c++20"] = true,
+        ["mingw_i386_/usr/bin/i686-w64-mingw32-g++__cxx_cxflags_-m32_-Wno-gnu-line-marker -Werror"] = true,
+        ["mingw_i386_/usr/bin/i686-w64-mingw32-g++__cxx__-m32_-Os"] = true,
+        ["mingw_i386_/usr/bin/i686-w64-mingw32-g++__cxx_cxflags_-m32_-MMD -MF"] = true,
+        ["mingw_i386_/usr/bin/i686-w64-mingw32-g++__cxx_cxflags_-m32_-DNDEBUG"] = true
     },
     find_program_fetch_package_system = {
-        cmake = "/usr/bin/cmake",
-        ninja = "/usr/bin/ninja"
+        ninja = "/usr/bin/ninja",
+        cmake = "/usr/bin/cmake"
     },
-    find_programver_fetch_package_system = {
-        ["/usr/bin/ninja"] = "1.13.2",
-        ["/usr/bin/cmake"] = "4.2.3"
+    find_program_fetch_package_xmake = {
+        ninja = false,
+        nasm = false,
+        cmake = false
+    },
+    ["detect.sdks.find_ascend"] = {
+        ascend = false
+    },
+    find_program_mingw_arch_i386_plat_mingw_checktoolcc = {
+        ["i686-w64-mingw32-gcc"] = "/usr/bin/i686-w64-mingw32-gcc"
     },
     find_program_mingw_arch_i386_plat_mingw_checktoolld = {
         ["i686-w64-mingw32-g++"] = "/usr/bin/i686-w64-mingw32-g++"
-    },
-    find_package_mingw_i386_fetch_package_system = {
-        ["libjpeg-turbo_0d48bab0120d483d97e197ee9492d243_release_external"] = false,
-        taglib_d7034b93886f4d75aa57f95b7f3ec08f_release_external = false,
-        libcurl_029729f74f2248d4aa449b154ad87bed_release_external = false,
-        utfcpp_f8aa9a72920f4b25ba746b99da8ac6d1_release_external = false,
-        nlohmann_json_1345207c88134fbc93af8ad5d60ec8e0_release_external = false,
-        zlib_264affa4ed7347e999d99d8958b86a3e_release_external = false,
-        cpr_b4ee8ba57258485eae4fab1b613ab447_release_external = false
-    },
-    ["lib.detect.has_flags"] = {
-        ["mingw_i386_/usr/bin/i686-w64-mingw32-g++__cxx_cxflags_-m32_-DNDEBUG"] = true,
-        ["mingw_i386_/usr/bin/i686-w64-mingw32-g++__cxx_cxflags_-m32_-Wno-gnu-line-marker -Werror"] = true,
-        ["mingw_i386_/usr/bin/i686-w64-mingw32-gcc__cc_cxflags_-m32_-Wno-gnu-line-marker -Werror"] = true,
-        ["mingw_i386_/usr/bin/i686-w64-mingw32-g++__cxx__-m32_-Os"] = true,
-        ["mingw_i386_/usr/bin/i686-w64-mingw32-g++__cxx_cxflags_-m32_-std=c++20"] = true,
-        ["mingw_i386_/usr/bin/i686-w64-mingw32-g++__cxx_cxflags_-m32_-fvisibility-inlines-hidden"] = true,
-        ["mingw_i386_/usr/bin/i686-w64-mingw32-g++__cxx_cxflags_-m32_-MMD -MF"] = true
     }
 }

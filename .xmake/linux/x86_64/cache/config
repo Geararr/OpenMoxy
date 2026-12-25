@@ -1,11 +1,12 @@
 {
+    options = {
+        arch = "i386",
+        plat = "mingw",
+        clean = true,
+        mode = "release"
+    },
     recheck = false,
     mtimes = {
-        ["xmake.lua"] = 1798174959
-    },
-    options = {
-        mode = "release",
-        plat = "mingw",
-        arch = "i386"
+        ["xmake.lua"] = 1798176413
     }
 }

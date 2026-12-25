@@ -33,6 +33,19 @@
         "xmake f -p mingw -a x86_64 -m release -y",
         "xmake -j3 -v",
         "xmake f -p mingw -a i386 -m release -y",
-        "xmake -j3 -v"
+        "xmake -j3 -v",
+        "xmake f -p linux -a x86_64 -m debug -c -y",
+        "xmake -j3 -v",
+        "xmake lua /usr/share/xmake/modules/private/utils/statistics.lua --verbose",
+        "xmake lua /usr/share/xmake/actions/build/cleaner.lua --verbose",
+        "xmake f -p linux -a x86_64 -m release -c -y",
+        "xmake clean",
+        "xmake -r -j3 -v",
+        "xmake f -p mingw -a x86_64 -m release -c -y",
+        "xmake clean",
+        "xmake -r -j3 -v",
+        "xmake f -p mingw -a i386 -m release -c -y",
+        "xmake clean",
+        "xmake -r -j3 -v"
     }
 }

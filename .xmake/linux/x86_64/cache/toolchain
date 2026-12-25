@@ -1,279 +1,289 @@
 {
-    fasm_arch_i386_plat_mingw = {
-        __checked = false,
-        plat = "mingw",
-        __global = true,
-        arch = "i386"
-    },
-    envs_arch_i386_plat_mingw = {
-        __checked = false,
-        plat = "mingw",
-        __global = true,
-        arch = "i386"
-    },
-    nasm_arch_x86_64_plat_linux = {
-        __checked = true,
-        plat = "linux",
-        arch = "x86_64"
-    },
-    go_arch_i386_plat_windows = {
-        plat = "windows",
-        arch = "i386"
-    },
-    nasm_arch_i386_plat_windows = {
-        plat = "windows",
-        arch = "i386"
-    },
-    envs_arch_x86_64_plat_linux = {
-        __checked = true,
-        plat = "linux",
-        arch = "x86_64"
-    },
-    tool_platform_mingw_i386_as = {
-        program = "/usr/bin/i686-w64-mingw32-gcc",
-        toolchain_info = {
-            cachekey = "mingw_arch_i386_plat_mingw",
-            name = "mingw",
-            plat = "mingw",
-            arch = "i386"
-        },
-        toolname = "gcc"
-    },
-    tool_target_OpenMoxy_mingw_i386_ld = {
-        toolchain_info = {
-            cachekey = "mingw_arch_i386_plat_mingw",
-            name = "mingw",
-            plat = "mingw",
-            arch = "i386"
-        },
-        program = "/usr/bin/i686-w64-mingw32-g++",
-        toolname = "gxx"
-    },
-    tool_platform_mingw_i386_ld = {
-        program = "/usr/bin/i686-w64-mingw32-g++",
-        toolchain_info = {
-            cachekey = "mingw_arch_i386_plat_mingw",
-            name = "mingw",
-            plat = "mingw",
-            arch = "i386"
-        },
-        toolname = "gxx"
-    },
-    nim_arch_x86_64_plat_linux = {
-        __checked = false,
-        plat = "linux",
-        arch = "x86_64"
-    },
-    yasm_arch_x86_64_plat_linux = {
-        __checked = true,
-        plat = "linux",
-        arch = "x86_64"
-    },
-    go_arch_x86_64_plat_linux = {
-        __checked = true,
-        plat = "linux",
-        arch = "x86_64"
-    },
-    swift_arch_x86_64_plat_linux = {
-        __checked = true,
-        plat = "linux",
-        arch = "x86_64"
-    },
-    fpc_arch_x86_64_plat_linux = {
-        __checked = true,
-        plat = "linux",
-        arch = "x86_64"
-    },
-    zig_arch_i386_plat_windows = {
-        plat = "windows",
-        arch = "i386"
-    },
-    dotnet_arch_x86_64_plat_linux = {
-        __checked = false,
-        plat = "linux",
-        arch = "x86_64"
-    },
-    tool_platform_mingw_i386_ar = {
-        program = "/usr/bin/i686-w64-mingw32-ar",
-        toolchain_info = {
-            cachekey = "mingw_arch_i386_plat_mingw",
-            name = "mingw",
-            plat = "mingw",
-            arch = "i386"
-        },
-        toolname = "ar"
-    },
-    nim_arch_i386_plat_windows = {
-        plat = "windows",
-        arch = "i386"
-    },
-    yasm_arch_i386_plat_windows = {
-        plat = "windows",
-        arch = "i386"
-    },
-    rust_arch_i386_plat_windows = {
-        plat = "windows",
-        arch = "i386"
-    },
-    go_arch_i386_plat_mingw = {
-        __checked = false,
-        plat = "mingw",
-        __global = true,
-        arch = "i386"
-    },
-    gcc_arch_x86_64_plat_linux = {
-        __checked = {
-            name = "gcc",
-            program = "/usr/bin/gcc"
-        },
-        plat = "linux",
-        arch = "x86_64"
-    },
-    fpc_arch_i386_plat_windows = {
-        plat = "windows",
-        arch = "i386"
-    },
-    tool_platform_mingw_i386_cc = {
-        program = "/usr/bin/i686-w64-mingw32-gcc",
-        toolchain_info = {
-            cachekey = "mingw_arch_i386_plat_mingw",
-            name = "mingw",
-            plat = "mingw",
-            arch = "i386"
-        },
-        toolname = "gcc"
-    },
-    cuda_arch_x86_64_plat_linux = {
-        __checked = true,
-        plat = "linux",
-        arch = "x86_64"
-    },
-    swift_arch_i386_plat_windows = {
-        plat = "windows",
-        arch = "i386"
-    },
-    dotnet_arch_i386_plat_windows = {
-        plat = "windows",
-        arch = "i386"
-    },
-    cuda_arch_i386_plat_windows = {
-        plat = "windows",
-        arch = "i386"
-    },
-    tool_platform_mingw_i386_ranlib = {
-        program = "/usr/bin/i686-w64-mingw32-ranlib",
-        toolchain_info = {
-            cachekey = "mingw_arch_i386_plat_mingw",
-            name = "mingw",
-            plat = "mingw",
-            arch = "i386"
-        },
-        toolname = "ranlib"
-    },
-    ascendc_arch_x86_64_plat_linux = {
-        __checked = false,
-        plat = "linux",
-        arch = "x86_64"
-    },
-    tool_target_OpenMoxy_mingw_i386_cxx = {
-        toolchain_info = {
-            cachekey = "mingw_arch_i386_plat_mingw",
-            name = "mingw",
-            plat = "mingw",
-            arch = "i386"
-        },
-        program = "/usr/bin/i686-w64-mingw32-g++",
-        toolname = "gxx"
+    gfortran_arch_i386_plat_windows = {
+        arch = "i386",
+        plat = "windows"
     },
     yasm_arch_i386_plat_mingw = {
-        __checked = false,
-        plat = "mingw",
+        arch = "i386",
         __global = true,
-        arch = "i386"
-    },
-    tool_platform_mingw_i386_sh = {
-        program = "/usr/bin/i686-w64-mingw32-g++",
-        toolchain_info = {
-            cachekey = "mingw_arch_i386_plat_mingw",
-            name = "mingw",
-            plat = "mingw",
-            arch = "i386"
-        },
-        toolname = "gxx"
-    },
-    tool_platform_mingw_i386_mrc = {
-        program = "/usr/bin/i686-w64-mingw32-windres",
-        toolchain_info = {
-            cachekey = "mingw_arch_i386_plat_mingw",
-            name = "mingw",
-            plat = "mingw",
-            arch = "i386"
-        },
-        toolname = "windres"
-    },
-    mingw_arch_i386_plat_mingw = {
-        __checked = true,
-        plat = "mingw",
-        bindir = "/usr/bin",
-        cross = "i686-w64-mingw32-",
-        mingw = "/usr",
-        __global = true,
-        arch = "i386"
-    },
-    cross_arch_x86_64_plat_linux = {
-        plat = "linux",
-        arch = "x86_64"
-    },
-    gfortran_arch_x86_64_plat_linux = {
-        __checked = true,
-        plat = "linux",
-        arch = "x86_64"
-    },
-    zig_arch_x86_64_plat_linux = {
         __checked = false,
+        plat = "mingw"
+    },
+    zig_arch_i386_plat_windows = {
+        arch = "i386",
+        plat = "windows"
+    },
+    fpc_arch_i386_plat_windows = {
+        arch = "i386",
+        plat = "windows"
+    },
+    gcc_arch_x86_64_plat_linux = {
+        arch = "x86_64",
         plat = "linux",
-        arch = "x86_64"
+        __checked = {
+            program = "/usr/bin/gcc",
+            name = "gcc"
+        }
+    },
+    yasm_arch_i386_plat_windows = {
+        arch = "i386",
+        plat = "windows"
     },
     msvc_arch_i386_plat_windows = {
-        plat = "windows",
-        arch = "i386"
+        arch = "i386",
+        plat = "windows"
     },
-    nasm_arch_i386_plat_mingw = {
-        __checked = false,
-        plat = "mingw",
+    cuda_arch_i386_plat_windows = {
+        arch = "i386",
+        plat = "windows"
+    },
+    dotnet_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        plat = "linux",
+        __checked = false
+    },
+    yasm_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        plat = "linux",
+        __checked = true
+    },
+    envs_arch_i386_plat_mingw = {
+        arch = "i386",
         __global = true,
-        arch = "i386"
+        __checked = false,
+        plat = "mingw"
     },
-    clang_arch_i386_plat_windows = {
-        plat = "windows",
-        arch = "i386"
+    zig_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        plat = "linux",
+        __checked = false
     },
-    tool_platform_mingw_i386_cxx = {
-        program = "/usr/bin/i686-w64-mingw32-g++",
+    tool_platform_mingw_i386_cc = {
+        toolname = "gcc",
         toolchain_info = {
             cachekey = "mingw_arch_i386_plat_mingw",
-            name = "mingw",
             plat = "mingw",
+            name = "mingw",
             arch = "i386"
         },
-        toolname = "gxx"
+        program = "/usr/bin/i686-w64-mingw32-gcc"
     },
-    gfortran_arch_i386_plat_windows = {
-        plat = "windows",
-        arch = "i386"
+    rust_arch_i386_plat_windows = {
+        arch = "i386",
+        plat = "windows"
     },
-    rust_arch_x86_64_plat_linux = {
-        __checked = true,
+    nim_arch_x86_64_plat_linux = {
+        arch = "x86_64",
         plat = "linux",
-        arch = "x86_64"
-    },
-    fasm_arch_x86_64_plat_linux = {
-        __checked = true,
-        plat = "linux",
-        arch = "x86_64"
+        __checked = false
     },
     clang_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        plat = "linux"
+    },
+    tool_platform_mingw_i386_as = {
+        toolname = "gcc",
+        toolchain_info = {
+            cachekey = "mingw_arch_i386_plat_mingw",
+            plat = "mingw",
+            name = "mingw",
+            arch = "i386"
+        },
+        program = "/usr/bin/i686-w64-mingw32-gcc"
+    },
+    tool_target_OpenMoxy_mingw_i386_ld = {
+        toolname = "gxx",
+        program = "/usr/bin/i686-w64-mingw32-g++",
+        toolchain_info = {
+            arch = "i386",
+            name = "mingw",
+            plat = "mingw",
+            cachekey = "mingw_arch_i386_plat_mingw"
+        }
+    },
+    tool_platform_mingw_i386_sh = {
+        toolname = "gxx",
+        toolchain_info = {
+            cachekey = "mingw_arch_i386_plat_mingw",
+            plat = "mingw",
+            name = "mingw",
+            arch = "i386"
+        },
+        program = "/usr/bin/i686-w64-mingw32-g++"
+    },
+    nasm_arch_i386_plat_windows = {
+        arch = "i386",
+        plat = "windows"
+    },
+    mingw_arch_i386_plat_mingw = {
+        plat = "mingw",
+        mingw = "/usr",
+        cross = "i686-w64-mingw32-",
+        arch = "i386",
+        __global = true,
+        bindir = "/usr/bin",
+        __checked = true
+    },
+    rust_arch_x86_64_plat_linux = {
+        arch = "x86_64",
         plat = "linux",
-        arch = "x86_64"
+        __checked = true
+    },
+    nim_arch_i386_plat_windows = {
+        arch = "i386",
+        plat = "windows"
+    },
+    nasm_arch_i386_plat_mingw = {
+        arch = "i386",
+        __global = true,
+        __checked = false,
+        plat = "mingw"
+    },
+    go_arch_i386_plat_mingw = {
+        arch = "i386",
+        __global = true,
+        __checked = false,
+        plat = "mingw"
+    },
+    gfortran_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        plat = "linux",
+        __checked = true
+    },
+    swift_arch_i386_plat_windows = {
+        arch = "i386",
+        plat = "windows"
+    },
+    clang_arch_i386_plat_windows = {
+        arch = "i386",
+        plat = "windows"
+    },
+    go_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        plat = "linux",
+        __checked = true
+    },
+    tool_target_OpenMoxy_mingw_i386_mrc = {
+        toolname = "windres",
+        program = "/usr/bin/i686-w64-mingw32-windres",
+        toolchain_info = {
+            arch = "i386",
+            name = "mingw",
+            plat = "mingw",
+            cachekey = "mingw_arch_i386_plat_mingw"
+        }
+    },
+    cuda_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        plat = "linux",
+        __checked = true
+    },
+    tool_target_OpenMoxy_mingw_i386_cxx = {
+        toolname = "gxx",
+        program = "/usr/bin/i686-w64-mingw32-g++",
+        toolchain_info = {
+            arch = "i386",
+            name = "mingw",
+            plat = "mingw",
+            cachekey = "mingw_arch_i386_plat_mingw"
+        }
+    },
+    fasm_arch_i386_plat_mingw = {
+        arch = "i386",
+        __global = true,
+        __checked = false,
+        plat = "mingw"
+    },
+    fasm_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        plat = "linux",
+        __checked = true
+    },
+    dotnet_arch_i386_plat_windows = {
+        arch = "i386",
+        plat = "windows"
+    },
+    swift_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        plat = "linux",
+        __checked = true
+    },
+    tool_platform_mingw_i386_mrc = {
+        toolname = "windres",
+        toolchain_info = {
+            cachekey = "mingw_arch_i386_plat_mingw",
+            plat = "mingw",
+            name = "mingw",
+            arch = "i386"
+        },
+        program = "/usr/bin/i686-w64-mingw32-windres"
+    },
+    cross_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        plat = "linux"
+    },
+    tool_platform_mingw_i386_cxx = {
+        toolname = "gxx",
+        toolchain_info = {
+            cachekey = "mingw_arch_i386_plat_mingw",
+            plat = "mingw",
+            name = "mingw",
+            arch = "i386"
+        },
+        program = "/usr/bin/i686-w64-mingw32-g++"
+    },
+    tool_platform_mingw_i386_ranlib = {
+        toolname = "ranlib",
+        toolchain_info = {
+            cachekey = "mingw_arch_i386_plat_mingw",
+            plat = "mingw",
+            name = "mingw",
+            arch = "i386"
+        },
+        program = "/usr/bin/i686-w64-mingw32-ranlib"
+    },
+    tool_platform_mingw_i386_ar = {
+        toolname = "ar",
+        toolchain_info = {
+            cachekey = "mingw_arch_i386_plat_mingw",
+            plat = "mingw",
+            name = "mingw",
+            arch = "i386"
+        },
+        program = "/usr/bin/i686-w64-mingw32-ar"
+    },
+    nasm_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        plat = "linux",
+        __checked = true
+    },
+    go_arch_i386_plat_windows = {
+        arch = "i386",
+        plat = "windows"
+    },
+    envs_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        plat = "linux",
+        __checked = true
+    },
+    ascendc_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        plat = "linux",
+        __checked = false
+    },
+    fpc_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        plat = "linux",
+        __checked = true
+    },
+    tool_platform_mingw_i386_ld = {
+        toolname = "gxx",
+        toolchain_info = {
+            cachekey = "mingw_arch_i386_plat_mingw",
+            plat = "mingw",
+            name = "mingw",
+            arch = "i386"
+        },
+        program = "/usr/bin/i686-w64-mingw32-g++"
     }
 }
