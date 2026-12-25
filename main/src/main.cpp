@@ -4,9 +4,10 @@
 #include "uiManager.hpp"
 
 int main() {
-    OM::UiManager uiManager;
+    {
+        OM::UiManager uiManager;
+        uiManager.run();
+    } // all stack destructors are called
 
-    uiManager.run();
-
-    return 0;
+    return 0; // program ends safely
 }

@@ -12,10 +12,12 @@ docker_cmd = [
     f"{workspace}:/workspace",
     "-w",
     "/workspace",
+    "-e",
+    "XMAKE_ROOT=y",
     "openmoxy-builder",
     "bash",
     "-lc",
-    "python3 compile_cache.py linux debug",
+    "python3 compile.py",
 ]
 
 with subprocess.Popen(

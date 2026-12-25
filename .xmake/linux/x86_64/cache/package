@@ -1,53 +1,8 @@
 {
-    nlohmann_json = {
-        sysincludedirs = "/root/.xmake/packages/n/nlohmann_json/v3.12.0/b36e201b1206419d94ef523b409412cf/include",
-        installdir = "/root/.xmake/packages/n/nlohmann_json/v3.12.0/b36e201b1206419d94ef523b409412cf",
-        __requirestr = "nlohmann_json",
-        version = "v3.12.0",
-        __enabled = true,
-        license = "MIT"
-    },
-    taglib = {
-        sysincludedirs = {
-            "/root/.xmake/packages/t/taglib/v2.3.2/563cb37ef02344fba781c476e37e0907/include",
-            "/root/.xmake/packages/u/utfcpp/v5.0.0/bd70fc69337e412c8e615dbc7d8a417f/include",
-            "/root/.xmake/packages/u/utfcpp/v5.0.0/bd70fc69337e412c8e615dbc7d8a417f/include/utf8cpp",
-            "/root/.xmake/packages/z/zlib/v1.4/b366a6c2b58141b281aa20006b7783ab/include"
-        },
-        defines = "TAGLIB_STATIC",
-        links = {
-            "tag_c",
-            "tag",
-            "z"
-        },
-        envs = {
-            PATH = {
-                "/root/.xmake/packages/n/ninja/v1.13.2/0a9451759a4647b5923438b464085dd6/bin",
-                "/root/.xmake/packages/c/cmake/4.5.1/20d9b737845b4eb2a3af1214b3cf8b87/bin"
-            }
-        },
-        __enabled = true,
-        static = true,
-        installdir = "/root/.xmake/packages/t/taglib/v2.3.2/563cb37ef02344fba781c476e37e0907",
-        libfiles = {
-            "/root/.xmake/packages/t/taglib/v2.3.2/563cb37ef02344fba781c476e37e0907/lib/libtag_c.a",
-            "/root/.xmake/packages/t/taglib/v2.3.2/563cb37ef02344fba781c476e37e0907/lib/libtag.a",
-            "/root/.xmake/packages/z/zlib/v1.4/b366a6c2b58141b281aa20006b7783ab/lib/libz.a"
-        },
-        version = "v2.3.2",
-        linkdirs = {
-            "/root/.xmake/packages/t/taglib/v2.3.2/563cb37ef02344fba781c476e37e0907/lib",
-            "/root/.xmake/packages/z/zlib/v1.4/b366a6c2b58141b281aa20006b7783ab/lib"
-        },
-        __requirestr = "taglib",
-        license = "LGPL-2.1"
-    },
     ["libjpeg-turbo"] = {
-        sysincludedirs = "/root/.xmake/packages/l/libjpeg-turbo/3.1.4+1/9fe6598ae54143c9bc9f473a2fc5d7d6/include",
-        links = {
-            "turbojpeg",
-            "jpeg"
-        },
+        version = "3.1.4+1",
+        static = true,
+        linkdirs = "/root/.xmake/packages/l/libjpeg-turbo/3.1.4+1/0d48bab0120d483d97e197ee9492d243/lib",
         envs = {
             PATH = {
                 "/root/.xmake/packages/n/ninja/v1.13.2/0a9451759a4647b5923438b464085dd6/bin",
@@ -55,70 +10,161 @@
                 "/root/.xmake/packages/n/nasm/2.16.03/168b8a1ce3e4467998320bf818687de8/bin"
             }
         },
-        __enabled = true,
+        sysincludedirs = "/root/.xmake/packages/l/libjpeg-turbo/3.1.4+1/0d48bab0120d483d97e197ee9492d243/include",
         __requirestr = "libjpeg-turbo",
-        static = true,
+        license = "BSD-3-Clause",
+        installdir = "/root/.xmake/packages/l/libjpeg-turbo/3.1.4+1/0d48bab0120d483d97e197ee9492d243",
+        __enabled = true,
         libfiles = {
-            "/root/.xmake/packages/l/libjpeg-turbo/3.1.4+1/9fe6598ae54143c9bc9f473a2fc5d7d6/lib/libturbojpeg.a",
-            "/root/.xmake/packages/l/libjpeg-turbo/3.1.4+1/9fe6598ae54143c9bc9f473a2fc5d7d6/lib/libjpeg.a"
-        },
-        version = "3.1.4+1",
-        linkdirs = "/root/.xmake/packages/l/libjpeg-turbo/3.1.4+1/9fe6598ae54143c9bc9f473a2fc5d7d6/lib",
-        installdir = "/root/.xmake/packages/l/libjpeg-turbo/3.1.4+1/9fe6598ae54143c9bc9f473a2fc5d7d6",
-        license = "BSD-3-Clause"
-    },
-    libcurl = {
-        __enabled = false,
-        __requirestr = "libcurl"
-    },
-    cpr = {
-        sysincludedirs = {
-            "/root/.xmake/packages/c/cpr/1.14.2/d6728a2a86d14023847f8b06254fe3bf/include",
-            "/root/.xmake/packages/l/libcurl/8.21.0/12703feeea7545d3aa08302ce757c147/include",
-            "/root/.xmake/packages/o/openssl3/3.6.5/5b9380b6eb8b4d008573a15220db342c/include"
+            "/root/.xmake/packages/l/libjpeg-turbo/3.1.4+1/0d48bab0120d483d97e197ee9492d243/lib/libturbojpeg.a",
+            "/root/.xmake/packages/l/libjpeg-turbo/3.1.4+1/0d48bab0120d483d97e197ee9492d243/lib/libjpeg.a"
         },
         links = {
-            "cpr",
-            "curl",
-            "ssl",
-            "crypto"
+            "turbojpeg",
+            "jpeg"
+        }
+    },
+    nlohmann_json = {
+        version = "v3.12.0",
+        license = "MIT",
+        installdir = "/root/.xmake/packages/n/nlohmann_json/v3.12.0/1345207c88134fbc93af8ad5d60ec8e0",
+        sysincludedirs = "/root/.xmake/packages/n/nlohmann_json/v3.12.0/1345207c88134fbc93af8ad5d60ec8e0/include",
+        __requirestr = "nlohmann_json",
+        __enabled = true
+    },
+    cpr = {
+        version = "1.14.2",
+        static = true,
+        linkdirs = {
+            "/root/.xmake/packages/c/cpr/1.14.2/b4ee8ba57258485eae4fab1b613ab447/lib",
+            "/root/.xmake/packages/l/libcurl/8.21.0/029729f74f2248d4aa449b154ad87bed/lib"
         },
         envs = {
             PATH = {
                 "/root/.xmake/packages/n/ninja/v1.13.2/0a9451759a4647b5923438b464085dd6/bin",
-                "/root/.xmake/packages/c/cmake/4.5.1/20d9b737845b4eb2a3af1214b3cf8b87/bin",
-                "/root/.xmake/packages/p/pkg-config/0.29.2/a0aba256d7674c1bbee15f0ee1534e92/bin"
+                "/root/.xmake/packages/c/cmake/4.5.1/20d9b737845b4eb2a3af1214b3cf8b87/bin"
             }
+        },
+        sysincludedirs = {
+            "/root/.xmake/packages/c/cpr/1.14.2/b4ee8ba57258485eae4fab1b613ab447/include",
+            "/root/.xmake/packages/l/libcurl/8.21.0/029729f74f2248d4aa449b154ad87bed/include"
+        },
+        __requirestr = "cpr",
+        defines = "CURL_STATICLIB",
+        license = "MIT",
+        libfiles = {
+            "/root/.xmake/packages/c/cpr/1.14.2/b4ee8ba57258485eae4fab1b613ab447/lib/libcpr.a",
+            "/root/.xmake/packages/l/libcurl/8.21.0/029729f74f2248d4aa449b154ad87bed/lib/libcurl.a"
         },
         __enabled = true,
-        installdir = "/root/.xmake/packages/c/cpr/1.14.2/d6728a2a86d14023847f8b06254fe3bf",
-        __requirestr = "cpr",
-        static = true,
-        libfiles = {
-            "/root/.xmake/packages/c/cpr/1.14.2/d6728a2a86d14023847f8b06254fe3bf/lib/libcpr.a",
-            "/root/.xmake/packages/l/libcurl/8.21.0/12703feeea7545d3aa08302ce757c147/lib/libcurl.a",
-            "/root/.xmake/packages/o/openssl3/3.6.5/5b9380b6eb8b4d008573a15220db342c/lib/libssl.a",
-            "/root/.xmake/packages/o/openssl3/3.6.5/5b9380b6eb8b4d008573a15220db342c/lib/libcrypto.a"
-        },
         syslinks = {
-            "pthread",
-            "dl"
+            "advapi32",
+            "crypt32",
+            "wldap32",
+            "winmm",
+            "ws2_32",
+            "user32",
+            "iphlpapi",
+            "bcrypt",
+            "secur32"
         },
-        linkdirs = {
-            "/root/.xmake/packages/c/cpr/1.14.2/d6728a2a86d14023847f8b06254fe3bf/lib",
-            "/root/.xmake/packages/l/libcurl/8.21.0/12703feeea7545d3aa08302ce757c147/lib",
-            "/root/.xmake/packages/o/openssl3/3.6.5/5b9380b6eb8b4d008573a15220db342c/lib"
-        },
-        version = "1.14.2",
-        license = "MIT"
+        installdir = "/root/.xmake/packages/c/cpr/1.14.2/b4ee8ba57258485eae4fab1b613ab447",
+        links = {
+            "cpr",
+            "curl"
+        }
     },
-    slint_source = {
+    libcurl = {
+        version = "8.21.0",
+        static = true,
+        linkdirs = "/root/.xmake/packages/l/libcurl/8.21.0/029729f74f2248d4aa449b154ad87bed/lib",
         __requireconfs = {
             configs = {
-                shared = false
+                ssl = "winssl"
             }
         },
-        __enabled = false,
-        __requirestr = "slint_source v1.18.0"
+        sysincludedirs = "/root/.xmake/packages/l/libcurl/8.21.0/029729f74f2248d4aa449b154ad87bed/include",
+        installdir = "/root/.xmake/packages/l/libcurl/8.21.0/029729f74f2248d4aa449b154ad87bed",
+        __requirestr = "libcurl",
+        libfiles = "/root/.xmake/packages/l/libcurl/8.21.0/029729f74f2248d4aa449b154ad87bed/lib/libcurl.a",
+        defines = "CURL_STATICLIB",
+        __enabled = true,
+        license = "MIT",
+        syslinks = {
+            "advapi32",
+            "crypt32",
+            "wldap32",
+            "winmm",
+            "ws2_32",
+            "user32",
+            "iphlpapi",
+            "bcrypt",
+            "secur32"
+        },
+        envs = {
+            PATH = {
+                "/root/.xmake/packages/n/ninja/v1.13.2/0a9451759a4647b5923438b464085dd6/bin",
+                "/root/.xmake/packages/c/cmake/4.5.1/20d9b737845b4eb2a3af1214b3cf8b87/bin"
+            }
+        },
+        links = "curl"
+    },
+    taglib = {
+        version = "v2.3.2",
+        static = true,
+        linkdirs = {
+            "/root/.xmake/packages/t/taglib/v2.3.2/d7034b93886f4d75aa57f95b7f3ec08f/lib",
+            "/root/.xmake/packages/z/zlib/v1.4/264affa4ed7347e999d99d8958b86a3e/lib"
+        },
+        envs = {
+            PATH = {
+                "/root/.xmake/packages/n/ninja/v1.13.2/0a9451759a4647b5923438b464085dd6/bin",
+                "/root/.xmake/packages/c/cmake/4.5.1/20d9b737845b4eb2a3af1214b3cf8b87/bin"
+            }
+        },
+        sysincludedirs = {
+            "/root/.xmake/packages/t/taglib/v2.3.2/d7034b93886f4d75aa57f95b7f3ec08f/include",
+            "/root/.xmake/packages/u/utfcpp/v5.0.0/f8aa9a72920f4b25ba746b99da8ac6d1/include",
+            "/root/.xmake/packages/u/utfcpp/v5.0.0/f8aa9a72920f4b25ba746b99da8ac6d1/include/utf8cpp",
+            "/root/.xmake/packages/z/zlib/v1.4/264affa4ed7347e999d99d8958b86a3e/include"
+        },
+        __requirestr = "taglib",
+        defines = "TAGLIB_STATIC",
+        license = "LGPL-2.1",
+        installdir = "/root/.xmake/packages/t/taglib/v2.3.2/d7034b93886f4d75aa57f95b7f3ec08f",
+        __enabled = true,
+        libfiles = {
+            "/root/.xmake/packages/t/taglib/v2.3.2/d7034b93886f4d75aa57f95b7f3ec08f/lib/libtag_c.a",
+            "/root/.xmake/packages/t/taglib/v2.3.2/d7034b93886f4d75aa57f95b7f3ec08f/lib/libtag.a",
+            "/root/.xmake/packages/z/zlib/v1.4/264affa4ed7347e999d99d8958b86a3e/lib/libz.a"
+        },
+        links = {
+            "tag_c",
+            "tag",
+            "z"
+        }
+    },
+    slint_source = {
+        version = "v1.18.0",
+        static = true,
+        linkdirs = "/workspace/build/.packages/s/slint_source/v1.18.0/2c2f2b0765024702bfe0224c17ba060c/lib",
+        __requireconfs = {
+            configs = {
+                shared = true
+            }
+        },
+        sysincludedirs = {
+            "/workspace/build/.packages/s/slint_source/v1.18.0/2c2f2b0765024702bfe0224c17ba060c/include",
+            "/workspace/build/.packages/s/slint_source/v1.18.0/2c2f2b0765024702bfe0224c17ba060c/include/slint"
+        },
+        __requirestr = "slint_source v1.18.0",
+        libfiles = {
+            "/workspace/build/.packages/s/slint_source/v1.18.0/2c2f2b0765024702bfe0224c17ba060c/lib/libslint_cpp.dll.a",
+            "/workspace/build/.packages/s/slint_source/v1.18.0/2c2f2b0765024702bfe0224c17ba060c/lib/slint_cpp.dll"
+        },
+        installdir = "/workspace/build/.packages/s/slint_source/v1.18.0/2c2f2b0765024702bfe0224c17ba060c",
+        __enabled = true,
+        shared = true,
+        links = "slint_cpp"
     }
 }

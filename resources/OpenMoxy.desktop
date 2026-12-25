@@ -5,3 +5,4 @@ Icon=openmoxy_icon
 Type=Application
 Categories=Network;Utility;
 Terminal=false
+StartupWMClass=OpenMoxy

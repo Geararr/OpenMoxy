@@ -24,8 +24,10 @@ void UiManager::run() {
     if (!ui.has_value()) {
         ui = OpenMoxyUI::create();
     }
-    (*ui)->run();
-    ui.reset();
+    if (ui.has_value()) {
+        (*ui)->run();
+        ui.reset();
+    }
 }
 
 }

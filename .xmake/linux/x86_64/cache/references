@@ -1,16 +1,13 @@
 {
     packages = {
-        "/root/.xmake/packages/n/nlohmann_json/v3.12.0/b36e201b1206419d94ef523b409412cf",
-        "/root/.xmake/packages/n/ninja/v1.13.2/0a9451759a4647b5923438b464085dd6",
-        "/root/.xmake/packages/c/cmake/4.5.1/20d9b737845b4eb2a3af1214b3cf8b87",
-        "/root/.xmake/packages/u/utfcpp/v5.0.0/bd70fc69337e412c8e615dbc7d8a417f",
-        "/root/.xmake/packages/z/zlib/v1.4/b366a6c2b58141b281aa20006b7783ab",
-        "/root/.xmake/packages/t/taglib/v2.3.2/563cb37ef02344fba781c476e37e0907",
         "/root/.xmake/packages/n/nasm/2.16.03/168b8a1ce3e4467998320bf818687de8",
-        "/root/.xmake/packages/l/libjpeg-turbo/3.1.4+1/9fe6598ae54143c9bc9f473a2fc5d7d6",
-        "/root/.xmake/packages/o/openssl3/3.6.5/5b9380b6eb8b4d008573a15220db342c",
-        "/root/.xmake/packages/p/pkg-config/0.29.2/a0aba256d7674c1bbee15f0ee1534e92",
-        "/root/.xmake/packages/l/libcurl/8.21.0/12703feeea7545d3aa08302ce757c147",
-        "/root/.xmake/packages/c/cpr/1.14.2/d6728a2a86d14023847f8b06254fe3bf"
+        "/workspace/build/.packages/s/slint_source/v1.18.0/2c2f2b0765024702bfe0224c17ba060c",
+        "/root/.xmake/packages/n/nlohmann_json/v3.12.0/1345207c88134fbc93af8ad5d60ec8e0",
+        "/root/.xmake/packages/l/libjpeg-turbo/3.1.4+1/0d48bab0120d483d97e197ee9492d243",
+        "/root/.xmake/packages/l/libcurl/8.21.0/029729f74f2248d4aa449b154ad87bed",
+        "/root/.xmake/packages/t/taglib/v2.3.2/d7034b93886f4d75aa57f95b7f3ec08f",
+        "/root/.xmake/packages/c/cpr/1.14.2/b4ee8ba57258485eae4fab1b613ab447",
+        "/root/.xmake/packages/u/utfcpp/v5.0.0/f8aa9a72920f4b25ba746b99da8ac6d1",
+        "/root/.xmake/packages/z/zlib/v1.4/264affa4ed7347e999d99d8958b86a3e"
     }
 }

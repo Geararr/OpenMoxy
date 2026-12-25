@@ -85,7 +85,7 @@ target("OpenMoxy")
     end
 
     if is_plat("windows", "mingw") then
-        add_files("assets/openmoxy_icon.rc")
+        add_files("resources/openmoxy_icon.rc")
         add_syslinks("winmm", "imm32", "opengl32", "synchronization", "ntdll")
         add_ldflags("-mwindows", "-Wl,--subsystem,windows", "-static-libgcc", "-static-libstdc++", {force = true})
     end
